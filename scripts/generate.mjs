@@ -110,7 +110,6 @@ for (const theme of ["dark","light"]) {
   ${panel(1270,230,`<rect x="52" y="1296" width="9" height="9" rx="2" fill="${c.red}"/>${t(74,1306,"languages",15,c.ink,800)}${t(174,1306,"primary language by public repository count",12,c.muted,500)}${langSvg}`,.4)}
   ${panel(1510,250,`<rect x="52" y="1536" width="9" height="9" rx="2" fill="${c.red}"/>${t(74,1546,"contributions",15,c.ink,800)}${t(194,1546,"last 52 weeks · "+stats.total+" contributions",12,c.muted,500)}${heat}`,.5)}
   ${panel(1770,240,`<rect x="52" y="1796" width="9" height="9" rx="2" fill="${c.red}"/>${t(74,1806,"projects",15,c.ink,800)}${t(154,1806,"selected builds and concepts",12,c.muted,500)}${projectSvg}`,.6)}
-  ${panel(2020,0,"",.7)}
   <text x="52" y="2025" font-size="12" fill="${c.muted}">SAMPATH  /  GITHUB.COM/SAMPATH9955  ·  REFRESHED AUTOMATICALLY</text>
   </svg>`;
   await writeFile(`assets/dashboard-${theme}.svg`,svg);

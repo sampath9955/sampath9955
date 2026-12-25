@@ -21,7 +21,7 @@ I'm a B.Tech Computer Science student interested in building practical software 
 
 ```text
 FOCUS: AI/ML · COMPUTER VISION · FULL-STACK DEVELOPMENT
-BUILDING: ConnectAble AI · JEEVAN · SENTINEL concepts
+BUILDING: Agentic PPT Generator · ConnectAble AI · JEEVAN
 ```
 
 ## Technology stack
@@ -34,10 +34,10 @@ BUILDING: ConnectAble AI · JEEVAN · SENTINEL concepts
 
 | Project | What it explores |
 |---|---|
+| [Agentic PPT Generator](https://github.com/sampath9955/Agentic_PPT_Generator) | Next.js and FastAPI application that creates editable PowerPoint presentations with automated, rule-based layout selection. AI-generated research and LLM-powered content are planned improvements. |
 | [ConnectAble AI](https://github.com/sampath9955/connectable-ai) | Inclusive communication using Indian Sign Language recognition and speech/text accessibility. |
 | [ConnectAble AI App](https://github.com/sampath9955/Connectable_AI_App) | Application development for accessible communication. |
 | JEEVAN | AI-assisted fire detection and emergency-response monitoring concept. |
-| SENTINEL | AI-powered monitoring and inspection concept for field operations. |
 
 ## Highlights
 

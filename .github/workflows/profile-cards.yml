@@ -33,7 +33,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/dashboard-light.svg assets/dashboard-dark.svg
+          git add assets/profile-light.svg assets/profile-dark.svg
           if ! git diff --cached --quiet; then
             git commit -m "chore: refresh animated profile cards"
             git push

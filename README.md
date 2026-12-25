@@ -62,7 +62,7 @@ B.Tech Computer Science student building practical projects across AI/ML, comput
 ## Connect
 
 - **GitHub:** [@sampath9955](https://github.com/sampath9955)
-- **LinkedIn:** [ch-a-s-r-sampath](https://www.linkedin.com/in/ch-a-s-r-sampath/)
+- **LinkedIn:** [ch-a-s-r-sampath-34697039b](https://www.linkedin.com/in/ch-a-s-r-sampath-34697039b/)
 
 ---
 

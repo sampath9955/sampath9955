@@ -17,11 +17,11 @@ async function github(query) {
   if (!response.ok) throw new Error(`GitHub API error: ${response.status}`);
   const json = await response.json();
   if (json.errors) throw new Error(JSON.stringify(json.errors));
-  return json.data.viewer;
+  return json.data.user;
 }
 
 const query = `query {
-  viewer {
+  user(login: "sampath9955") {
     name login avatarUrl
     repositories(ownerAffiliations: OWNER, privacy: PUBLIC, first: 100) {
       totalCount

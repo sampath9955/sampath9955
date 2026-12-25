@@ -1,48 +1,56 @@
-# Hi, I'm Sri Naidu 👋 
+<div align="center">
 
-### Aspiring Software Developer | AI & Machine Learning Enthusiast
+# SAMPATH
 
-Welcome to my GitHub profile! I'm interested in building practical technology solutions using software development, Artificial Intelligence, and Machine Learning.
+### AI / ML Engineer in the making · Full-stack developer · Accessibility technology
 
-### 🚀 Featured Projects
+[![GitHub](https://img.shields.io/badge/GitHub-sampath9955-181717?logo=github)](https://github.com/sampath9955)
 
-#### 1. ConnectAble AI
-An AI-powered inclusive communication platform designed to help bridge communication barriers using Indian Sign Language recognition, speech-to-text, text-to-speech, and accessibility tools.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/profile-dark.svg">
+  <img src="assets/profile-light.svg" alt="Sampath's animated GitHub profile dashboard" width="100%">
+</picture>
 
-- Technologies: Next.js, TypeScript, Python, FastAPI, MediaPipe, Firebase
-- Repository: https://github.com/sampath9955/connectable-ai
-
-#### 2. ConnectAble AI App
-An ongoing project exploring application development and accessible communication technologies.
-
-- Repository: https://github.com/sampath9955/Connectable_AI_App
-
-#### 3. JEEVAN – AI Fire Rescue System
-An intelligent emergency rescue concept combining AI-powered cameras, local detection, and a centralized monitoring system to support faster emergency response.
-
-#### 4. ShadowTrace AI
-An AI-powered concept for dark web threat intelligence and threat actor attribution.
-
-### 🛠️ Technologies & Interests
-
-- Programming: JavaScript, TypeScript, Python
-- Web Development: Next.js, React
-- Backend: FastAPI
-- AI/ML: MediaPipe, Machine Learning, Computer Vision
-- Tools: Git, GitHub, Firebase
-- Interests: Artificial Intelligence, Accessibility Technology, Full-Stack Development
-
-### 🎯 Current Goals
-
-- Build useful real-world software projects.
-- Improve my skills in AI and full-stack development.
-- Develop accessible and intelligent applications.
-- Learn, experiment, and contribute to open-source projects.
-
-### 📫 Connect With Me
-
-- GitHub: https://github.com/sampath9955
+</div>
 
 ---
 
-⭐ Thanks for visiting my profile!
+## About
+
+I'm a B.Tech Computer Science student interested in building practical software with AI, machine learning, and accessible technology. I enjoy taking ideas from problem definition to working prototypes.
+
+```text
+FOCUS: AI/ML · COMPUTER VISION · FULL-STACK DEVELOPMENT
+BUILDING: ConnectAble AI · JEEVAN · SENTINEL concepts
+```
+
+## Technology stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,java,c,typescript,javascript,react,nextjs,fastapi,firebase,git,github&theme=light" alt="Technology stack">
+</p>
+
+## Selected work
+
+| Project | What it explores |
+|---|---|
+| [ConnectAble AI](https://github.com/sampath9955/connectable-ai) | Inclusive communication using Indian Sign Language recognition and speech/text accessibility. |
+| [ConnectAble AI App](https://github.com/sampath9955/Connectable_AI_App) | Application development for accessible communication. |
+| JEEVAN | AI-assisted fire detection and emergency-response monitoring concept. |
+| SENTINEL | AI-powered monitoring and inspection concept for field operations. |
+
+## Highlights
+
+- Silver Medalist — Andhra Pradesh State Skills Competition 2026, Digital Interactive Media.
+- Selected to represent Andhra Pradesh at IndiaSkills 2026–27.
+- 8th Prize — MindSprint 2K26 National-Level Hackathon with ConnectAble AI.
+- 2nd Place — YogSathi UI/UX design competition.
+
+## Connect
+
+- GitHub: [@sampath9955](https://github.com/sampath9955)
+- LinkedIn: [ch-a-s-r-sampath](https://www.linkedin.com/in/ch-a-s-r-sampath/)
+
+---
+
+<sub>Profile statistics and contribution visuals are refreshed automatically by GitHub Actions. Stats reflect the data available to GitHub's API.</sub>

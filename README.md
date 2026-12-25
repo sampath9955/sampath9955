@@ -1,4 +1,4 @@
-# Hi, I'm Sri Naidu 👋
+# Hi, I'm Sri Naidu 👋 
 
 ### Aspiring Software Developer | AI & Machine Learning Enthusiast
 
